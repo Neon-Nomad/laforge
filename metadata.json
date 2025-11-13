@@ -1,0 +1,5 @@
+
+{
+  "name": "Forge Backend Compiler",
+  "description": "A policy-first backend compiler that takes developer-defined models and authorization policies and compiles them into a complete, production-ready backend stack."
+}
